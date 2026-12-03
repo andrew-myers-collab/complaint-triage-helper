@@ -2,6 +2,8 @@
 
 This tool never decides whether a complaint is reportable. A qualified person decides.
 
+[![ci](https://github.com/andrew-myers-collab/complaint-triage-helper/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/complaint-triage-helper/actions/workflows/ci.yml)
+
 ## Problem
 
 Complaint intake often starts as a free-text e-mail. The facts a reviewer needs (what happened, any injury,
